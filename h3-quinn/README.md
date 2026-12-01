@@ -2,8 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![CI](https://github.com/hyperium/h3/workflows/CI/badge.svg)](https://github.com/hyperium/h3/actions?query=workflow%3ACI)
-[![Crates.io](https://img.shields.io/crates/v/h3-quinn.svg)](https://crates.io/crates/h3-quinn)
-[![Documentation](https://docs.rs/h3-quinn/badge.svg)](https://docs.rs/h3-quinn)
+[![Crates.io](https://img.shields.io/crates/v/seera-h3-quinn.svg)](https://crates.io/crates/seera-h3-quinn)
+[![Documentation](https://docs.rs/seera-h3-quinn/badge.svg)](https://docs.rs/seera-h3-quinn)
 
 QUIC transport implementation for [h3](https://github.com/hyperium/h3) based on [Quinn](https://github.com/quinn-rs/quinn).
 

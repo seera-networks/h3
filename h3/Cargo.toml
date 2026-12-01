@@ -1,5 +1,5 @@
 [package]
-name = "h3"
+name = "seera-h3"
 version = "0.0.8"
 rust-version = "1.74"
 authors = [
@@ -8,7 +8,7 @@ authors = [
 ]
 license = "MIT"
 edition = "2021"
-documentation = "https://docs.rs/h3"
+documentation = "https://docs.rs/seera-h3"
 repository = "https://github.com/hyperium/h3"
 readme = "../README.md"
 description = "An async HTTP/3 implementation."
@@ -18,6 +18,9 @@ categories = [
     "web-programming::http-client",
     "web-programming::http-server",
 ]
+
+[lib]
+name = "h3"
 
 [features]
 i-implement-a-third-party-backend-and-opt-into-breaking-changes = []
@@ -54,4 +57,4 @@ tracing-subscriber = { version = "0.3", default-features = false, features = [
 ] }
 futures = { version = "0.3.28" }
 tokio-util = { version = "0.7.9" }
-h3-datagram = {path = "../h3-datagram" }
+seera-h3-datagram = { path = "../h3-datagram" }
