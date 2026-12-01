@@ -1,3 +1,20 @@
+### v0.0.9-p1 (2026-12-01)
+First release of `seera-h3`, the SEERA Networks fork of `h3`, based on upstream `master` at b6c9650.
+* rename the crate to `seera-h3` (the library name stays `h3`)
+* expose qpack module as unstable
+* properly report `H3_NO_ERROR` when the remote terminates a stream
+* add connect-ip (RFC 9484) as a known HTTP/3 CONNECT protocol
+* fix client behavior of standard CONNECT
+* expose 0-RTT detection at stream level
+* add WebSocket `:protocol` extension (RFC 9220)
+* apply backpressure before reading more frames
+* map QUIC `ConnectionClosed` to a typed error
+* reduce excess GREASE
+* release request tracking when the resolver ends early
+* flush data buffered by `send_data` before the next write and before finish
+* close the connection with an error when frames are too short
+* update dependencies
+
 ### v0.0.8 (2025-05-06)
 * fix integer overflow when parsing qpack prefixed integers
 * introduce new user facing error types 

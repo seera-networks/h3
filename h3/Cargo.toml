@@ -1,6 +1,6 @@
 [package]
 name = "seera-h3"
-version = "0.0.8"
+version = "0.0.9-p1"
 rust-version = "1.74"
 authors = [
     "Sean McArthur <sean@seanmonstar.com>",
