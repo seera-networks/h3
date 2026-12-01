@@ -1,6 +1,7 @@
 [package]
 name = "seera-h3-webtransport"
 version = "0.1.2"
+publish = false
 edition = "2021"
 documentation = "https://docs.rs/seera-h3-webtransport"
 repository = "https://github.com/seera-networks/h3"
@@ -22,9 +23,9 @@ http = "1"
 pin-project-lite = { version = "0.2", default-features = false }
 tracing = "0.1.37"
 tokio = { version = "1.28", default-features = false }
-seera-h3-datagram = { version = "0.0.2", path = "../h3-datagram" }
+seera-h3-datagram = { version = "0.0.2-p1", path = "../h3-datagram" }
 
 [dependencies.seera-h3]
-version = "0.0.8"
+version = "0.0.8-p1"
 path = "../h3"
 features = ["i-implement-a-third-party-backend-and-opt-into-breaking-changes"]
