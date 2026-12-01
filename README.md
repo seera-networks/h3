@@ -8,6 +8,8 @@ The crates are published under the following names:
 | Upstream | This fork |
 |---|---|
 | `h3` | [`seera-h3`](https://crates.io/crates/seera-h3) |
+| `h3-quinn` | [`seera-h3-quinn`](https://crates.io/crates/seera-h3-quinn) |
+| `h3-webtransport` | [`seera-h3-webtransport`](https://crates.io/crates/seera-h3-webtransport) |
 | `h3-datagram` | [`seera-h3-datagram`](https://crates.io/crates/seera-h3-datagram) |
 
 The library names are unchanged, so code keeps using `use h3::...` after adding `seera-h3` as a dependency.
