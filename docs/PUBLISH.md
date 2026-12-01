@@ -12,7 +12,7 @@ A collaborator follows these steps to publish:
 2. Another collaborator approves the pull request, but does not merge.
 3. The original collaborator merges (rebase) the pull request.
 4. Update locally to the merged branch.
-5. Run `cargo publish -p h3` (or other crate name).
+5. Run `cargo publish -p seera-h3` (or other crate name).
 6. Tag the release: `git tag h3-vX.Y.Z`, with the appropriate crate and
    version.
 7. Push the tag to GitHub: `git push upstream h3-v.X.Y.Z`.
