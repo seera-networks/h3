@@ -1,3 +1,14 @@
+### v0.0.11-p1 (2026-12-01)
+First release of `seera-h3-quinn`, the SEERA Networks fork of `h3-quinn`, based on upstream `master` at b6c9650.
+* rename the crate to `seera-h3-quinn` (the library name stays `h3_quinn`) and depend on `seera-h3` / `seera-h3-datagram`
+* expose 0-RTT detection at stream level
+* fix `stop_sending` panic when the recv stream is in-flight
+* allow checking `recv_id` while a read is pending
+* map QUIC `ConnectionClosed` to a typed error
+* flush data buffered by `send_data` before the next write and before finish
+* trim unused dependencies, replace `futures` with `futures-util`
+* update dependencies
+
 ### v0.0.10 (2025-05-06)
 * use new h3 error types
 * use new datagram traits
