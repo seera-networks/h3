@@ -1,3 +1,21 @@
+# About this fork
+
+This repository is a fork of [hyperium/h3](https://github.com/hyperium/h3), maintained by SEERA Networks.
+It exists to publish, on [crates.io](https://crates.io), versions of h3 that include the fixes and other changes needed by the software SEERA Networks releases.
+
+The crates are published under the following names:
+
+| Upstream | This fork |
+|---|---|
+| `h3` | [`seera-h3`](https://crates.io/crates/seera-h3) |
+| `h3-datagram` | [`seera-h3-datagram`](https://crates.io/crates/seera-h3-datagram) |
+
+The library names are unchanged, so code keeps using `use h3::...` after adding `seera-h3` as a dependency.
+
+The rest of this README is from the upstream project.
+
+---
+
 # h3
 
 An async HTTP/3 implementation.
